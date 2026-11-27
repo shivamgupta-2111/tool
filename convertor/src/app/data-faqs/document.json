@@ -1,0 +1,7 @@
+[
+  { "q": "What document formats can I convert between?", "a": "PDF, DOCX, XLSX, PPTX, TXT, HTML, CSV, RTF, and ODT. Common conversions include PDF → DOCX, DOCX → PDF, HTML → PDF, and CSV → XLSX." },
+  { "q": "Can I convert HTML to PDF?", "a": "Yes - HTML to PDF is fully supported. Upload an .html file, select PDF as the output, and download a rendered PDF. Useful for printing web pages or archiving web content." },
+  { "q": "Will formatting be preserved when converting?", "a": "Simple formatting (headings, paragraphs, tables) is preserved in most conversions. Complex layouts with custom fonts, embedded media, or advanced styles may vary by format pair. PDF → DOCX tends to have the most variation." },
+  { "q": "Are my documents stored or shared?", "a": "Never. Documents are processed in memory and returned immediately. Nothing is saved, logged, or accessible to anyone." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free conversions. Sign in for 3 more - 5 total per 5 minutes. A countdown popup appears when you hit the limit and resets automatically." }
+]

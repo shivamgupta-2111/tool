@@ -1,0 +1,26 @@
+[
+  {
+    "q": "What files does this tool support?",
+    "a": "Any file - images (JPG, PNG, WEBP), video (MP4, MOV), audio (MP3, WAV, AAC), PDFs, Word documents (.docx), and more. We read what's inside and show you everything."
+  },
+  {
+    "q": "What is metadata and why does it matter?",
+    "a": "Metadata is hidden data embedded in your files - your GPS location, name, which software you used, timestamps of when you edited it. When you share a photo, video or document, all this travels with it unless stripped."
+  },
+  {
+    "q": "What does 'dangerous' mean?",
+    "a": "Fields that can directly identify you or your location - GPS coordinates, your name as Author, timestamps, and software fingerprints. These are highlighted with an explanation of what they reveal."
+  },
+  {
+    "q": "Which fields can I strip vs not?",
+    "a": "Strippable fields are metadata added on top of the actual file content - EXIF tags, ID3 tags, document properties. Read-only fields like duration, resolution, page count are baked into the file format and cannot be removed without re-encoding."
+  },
+  {
+    "q": "Are my files stored anywhere?",
+    "a": "Never. Files are processed in memory and returned immediately. Nothing is saved to disk, logged, or seen by anyone."
+  },
+  {
+    "q": "What is the rate limit?",
+    "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes. No credit card needed. A countdown popup appears when you hit the limit and disappears automatically when it resets."
+  }
+]

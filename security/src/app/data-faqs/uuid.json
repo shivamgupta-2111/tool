@@ -1,0 +1,7 @@
+[
+  {"q":"What is the difference between UUID v1, v4 and v5?","a":"v1 is time-based and includes the MAC address of the generating machine - unique but potentially traceable. v4 is fully random - the most common choice for database IDs and distributed systems. v5 is deterministic - it generates the same UUID for the same namespace and name every time, useful for stable IDs from known data."},
+  {"q":"Are UUIDs guaranteed unique?","a":"v4 UUIDs have 122 bits of randomness. The probability of a collision is astronomically low - you'd need to generate a billion UUIDs per second for ~85 years to have a 50% chance of a single collision. In practice, they are unique."},
+  {"q":"Can I generate UUIDs in bulk?","a":"Yes - up to 50 at a time. Select the count, click Generate, and copy all with one click."},
+  {"q":"Are the UUIDs stored?","a":"Never. UUIDs are generated server-side and returned immediately. Nothing is logged or saved."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

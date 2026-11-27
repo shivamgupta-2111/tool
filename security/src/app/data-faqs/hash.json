@@ -1,0 +1,7 @@
+[
+  {"q":"Which hashing algorithms are supported?","a":"MD5, SHA-1, SHA-256, SHA-512, SHA-3-256, SHA-3-512, and Blake2b. SHA-256 is the current standard for most use cases. MD5 and SHA-1 are provided for legacy compatibility only - do not use them for new security-sensitive applications."},
+  {"q":"Is hashing the same as encryption?","a":"No. Hashing is one-way - you cannot reverse a hash back to the original input. Encryption is two-way - you can decrypt back to plaintext with the right key. Use hashing for passwords and checksums, encryption for data you need to retrieve."},
+  {"q":"Can I use this to hash passwords?","a":"For production password storage, use bcrypt, scrypt or Argon2 instead - they are designed to be slow and defeat brute-force attacks. SHA-256 is too fast for password hashing in production."},
+  {"q":"Are my inputs stored?","a":"Never. The text you submit is hashed server-side and the result is returned immediately. No input or output is stored or logged."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

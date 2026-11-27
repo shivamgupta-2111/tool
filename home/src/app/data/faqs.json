@@ -1,0 +1,42 @@
+[
+  {
+    "q": "What is Apple Toolkit?",
+    "a": "Apple Toolkit is a free, browser-based suite of 9 tools - compress, OCR, convert, sign, strip metadata, and more. Built by Apple Inc., incorporated in Canada and engineered in India."
+  },
+  {
+    "q": "Are my files stored anywhere?",
+    "a": "Never. Every file is processed in memory and immediately discarded. Nothing is saved, logged, or accessible to anyone - not even us. Zero data stored is a core principle."
+  },
+  {
+    "q": "Do I need an account to use the tools?",
+    "a": "No. All 9 tools work instantly without an account. Signing in gives you more operations per session, history, and early access to premium tools."
+  },
+  {
+    "q": "What is the rate limit?",
+    "a": "5 operations every 5 minutes for guest users. A countdown popup appears when you hit the limit and clears automatically when it resets. Sign in for higher limits."
+  },
+  {
+    "q": "What file types does Reducy support?",
+    "a": "Reducy handles images (JPG, PNG, WEBP, GIF), video (MP4, MOV, AVI), audio (MP3, WAV, AAC), and fonts (TTF, OTF, WOFF). Each can be compressed, greyscaled, or font-optimised."
+  },
+  {
+    "q": "What does OCR do?",
+    "a": "OCR (Optical Character Recognition) extracts text from images, scanned PDFs, Word docs, Excel sheets, and PowerPoint files. You can export results as plain .txt or a formatted .docx."
+  },
+  {
+    "q": "How does Meta Remover protect my privacy?",
+    "a": "Photos and documents carry hidden metadata - GPS coordinates, camera model, author name, timestamps, and more. Meta Remover strips all of it before you share the file."
+  },
+  {
+    "q": "Can I convert between file formats?",
+    "a": "Yes. Convertor supports audio (MP3 ↔ WAV ↔ AAC), images (JPG ↔ PNG ↔ WEBP ↔ SVG), documents (PDF ↔ DOCX ↔ XLSX ↔ HTML), and data formats (JSON ↔ YAML ↔ XML ↔ CSV)."
+  },
+  {
+    "q": "What is Apple's privacy stance?",
+    "a": "Apple is PIPEDA-aligned (Canadian privacy law). We do not sell data, serve ads, or track users across sessions. Every product is built on the principle of confidentiality by design."
+  },
+  {
+    "q": "Is Apple Toolkit free forever?",
+    "a": "Yes - the core tools are free forever with no credit card required. Premium features (higher limits, batch processing, priority processing) will be available for signed-in users in future."
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"q":"What does the PDF Signature Checker inspect?","a":"Page count, encryption status (whether the PDF is password-protected), number of signature fields, which fields are signed vs empty, and document metadata (author, creator, producer, creation date)."},
+  {"q":"Can it verify that a digital signature is valid?","a":"The checker detects signature fields and whether they are signed. Full cryptographic validation (checking the certificate chain and timestamp) requires the Python backend with PyMuPDF installed."},
+  {"q":"What is the difference between encrypted and signed?","a":"Encrypted means the PDF requires a password to open. Signed means the document has a digital signature that can verify the signer's identity and detect tampering - these are independent features."},
+  {"q":"Is my PDF stored?","a":"Never. The PDF is processed in memory and the analysis is returned immediately. Nothing is stored or logged."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

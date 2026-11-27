@@ -1,0 +1,7 @@
+[
+  { "q": "What can the Apple Convertor do?", "a": "Four dedicated convertors: Image (JPG, PNG, WEBP, GIF and more), Audio & Video (MP3, MP4, WAV, AAC, MKV and more), Document (PDF, DOCX, XLSX, HTML), and Data (JSON, YAML, TOML, XML, CSV, Markdown). Each opens as a focused tool." },
+  { "q": "Do I need an account?", "a": "No account needed to get started. Guest users get 2 free conversions per 5 minutes. Sign in with just your email for 3 more - no password, no credit card." },
+  { "q": "Are my files stored?", "a": "Never. All files and data are processed in memory and returned immediately. Nothing is saved, logged, or accessible to anyone at Apple." },
+  { "q": "What is the rate limit?", "a": "Guest: 2 operations per 5-minute window. Signed in: 5 total. A countdown popup shows the reset timer when you hit the limit - no action needed, it resets automatically." },
+  { "q": "Is this free forever?", "a": "Yes. The Apple Convertor is free as part of the Apple Toolkit. No paywalls, no ads, no data harvesting." }
+]

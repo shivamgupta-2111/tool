@@ -1,0 +1,7 @@
+[
+  {"q":"What tools are in the Security Toolkit?","a":"11 tools - Token Generator, Hash Text, UUID Generator, ULID Generator, Encrypt & Decrypt, HMAC Generator, RSA Key Pair, Password Generator, Lock Document (PDF), PDF Signature Checker, and Add Watermark."},
+  {"q":"Do I need an account?","a":"No account needed to get started. Guest users get 2 free operations per 5 minutes. Sign in with just your email for 3 more - no password, no credit card."},
+  {"q":"Are my files or inputs stored?","a":"Never. All inputs, files and outputs are processed in memory and discarded immediately. Nothing is saved or logged."},
+  {"q":"What is the rate limit?","a":"Guest: 2 operations per 5-minute window. Signed in: 5 total. A countdown popup shows the reset timer when you hit the limit."},
+  {"q":"Is this free forever?","a":"Yes. The Apple Security Toolkit is completely free, no paywalls, no ads, no data harvesting."}
+]

@@ -1,0 +1,7 @@
+[
+  { "q": "What data format conversions are supported?", "a": "JSON ↔ YAML, JSON ↔ TOML, JSON ↔ XML, JSON ↔ CSV, XML → JSON, CSV → JSON, and Markdown → HTML. Paste your input, select the conversion, click Convert." },
+  { "q": "Is the conversion done in the browser or on a server?", "a": "Conversions are handled by the Apple backend (FastAPI). Your input is sent securely, converted, and returned. Nothing is stored or logged after the response." },
+  { "q": "Can I convert large JSON or YAML files?", "a": "Yes, within reasonable limits. The text editor is best suited for configuration files and structured data up to a few hundred KB. For large datasets, consider using a CLI tool like yq or jq." },
+  { "q": "Can I download the output?", "a": "Yes - after conversion, use the Download button to save the result as a file with the correct extension (.yaml, .json, .csv, etc.). You can also copy to clipboard directly." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free conversions. Sign in for 3 more - 5 total per 5 minutes. A countdown popup appears when you hit the limit and resets automatically." }
+]

@@ -1,0 +1,7 @@
+[
+  { "q": "What is the difference between UUID v1, v4 and v5?", "a": "UUID v1 is time-based and includes a timestamp and MAC address - predictable but sortable. UUID v4 is fully random - most commonly used. UUID v5 is deterministic: given the same namespace and name you always get the same UUID - useful for generating consistent IDs." },
+  { "q": "Are UUID v4s truly unique?", "a": "The probability of generating a duplicate is astronomically small (1 in 2^122). For all practical purposes they are unique globally." },
+  { "q": "What namespace should I use for UUID v5?", "a": "Use a fixed UUID as the namespace for your application (e.g. the URL namespace for URL-based IDs). The same namespace + name always produces the same UUID v5, which is its key feature." },
+  { "q": "Are my UUIDs stored anywhere?", "a": "Never. UUIDs are generated and returned immediately. Nothing is logged." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

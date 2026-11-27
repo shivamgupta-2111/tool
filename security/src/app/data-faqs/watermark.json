@@ -1,0 +1,7 @@
+[
+  {"q":"What file types can I watermark?","a":"PDF files and images (JPG, PNG, WEBP). The watermark is applied as a diagonal text overlay across every page of the PDF or the entire image."},
+  {"q":"Can I control the watermark appearance?","a":"Yes - customise the text, font size (18–96px), opacity (5–60%), and colour (red, gray, blue, black). A live preview updates as you change settings."},
+  {"q":"Is the watermark removable?","a":"Text watermarks applied to PDFs with PyMuPDF are baked into the page rendering layer, making them difficult (but not impossible) to remove with advanced PDF editing tools. For high-security use, consider a digital signature instead."},
+  {"q":"Is my file stored?","a":"Never. Your file is processed in memory and the watermarked version is returned immediately. Nothing is stored or logged after the response."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

@@ -1,0 +1,7 @@
+[
+  {"q":"What is a ULID?","a":"A Universally Unique Lexicographically Sortable Identifier - 26 characters, URL-safe, and sortable by creation time. The first 10 characters encode the timestamp (millisecond precision) and the last 16 characters are random."},
+  {"q":"How is a ULID different from a UUID?","a":"ULIDs are lexicographically sortable - you can sort them alphabetically and get chronological order. UUIDs (v4) are fully random and have no time component. ULIDs are also shorter and URL-safe without hyphens."},
+  {"q":"When should I use ULIDs instead of UUIDs?","a":"Use ULIDs when you need database primary keys that sort chronologically, reduce index fragmentation in B-tree indexes, and are human-readable without special tooling. UUIDs are fine when ordering doesn't matter."},
+  {"q":"Are ULIDs stored?","a":"Never. ULIDs are generated server-side and returned immediately. Nothing is logged or saved."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

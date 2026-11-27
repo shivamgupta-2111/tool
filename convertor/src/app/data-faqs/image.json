@@ -1,0 +1,7 @@
+[
+  { "q": "What image formats can I convert between?", "a": "JPG/JPEG, PNG, WEBP, GIF, BMP, TIFF, SVG, ICO, and AVIF. All 9 formats work as both input and output - convert any combination in one click." },
+  { "q": "Will converting change my image quality?", "a": "Lossy formats like JPG may reduce quality slightly when converting from lossless formats (PNG, WEBP). Converting between lossless formats preserves quality fully. The before/after preview lets you check the result before downloading." },
+  { "q": "Can I convert SVG to a raster format?", "a": "Yes - SVG to JPG, PNG, WEBP and more are all supported. Vector graphics are rasterised at a standard resolution during conversion." },
+  { "q": "Are my images stored or shared?", "a": "Never. Your file is processed in memory and returned immediately. Nothing is saved, logged, or accessible to anyone." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free conversions. Sign in for 3 more - 5 total per 5 minutes. A countdown popup appears when you hit the limit and resets automatically." }
+]

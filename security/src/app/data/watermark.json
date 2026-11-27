@@ -1,0 +1,7 @@
+[
+  { "q": "What file types can be watermarked?", "a": "PDFs and images (JPG, PNG, WEBP). Text is stamped diagonally across every page/image at the chosen opacity, font size, and colour." },
+  { "q": "Can the watermark be removed?", "a": "A properly applied watermark (especially at moderate opacity) is difficult to remove cleanly. It's a deterrent and attribution tool, not an absolute security measure. For high-security needs, consider metadata-based watermarking alongside visual watermarks." },
+  { "q": "What opacity value should I use?", "a": "0.10–0.15 for a subtle background watermark. 0.25–0.40 for a clearly visible mark. 0.60+ for a strong, intentionally obstructive watermark." },
+  { "q": "Is my file stored anywhere?", "a": "Never. Your file is processed in memory and the watermarked version returned immediately. Nothing is saved." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

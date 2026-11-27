@@ -1,0 +1,7 @@
+[
+  { "q": "Are these tools safe to use with real data?", "a": "Yes. All operations run either entirely in your browser (client-side) or on Apple's backend with zero persistence. Nothing you enter is stored, logged, or shared." },
+  { "q": "Which tools work offline / in the browser?", "a": "Token generation, UUID/ULID generation, and password generation all run client-side. Hash, HMAC, encrypt/decrypt, RSA, PDF lock, PDF signature check, and watermark require the backend API." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes. No credit card needed. A countdown popup appears when you hit the limit and resets automatically." },
+  { "q": "Do I need an account?", "a": "No account needed to start. Guest users get 2 ops per 5 minutes. Sign in with just your email (OTP, no password) to unlock 3 more." },
+  { "q": "Is the backend open-source?", "a": "The frontend is part of the Apple Toolkit. The Python backend (FastAPI) handles server-side cryptography operations. Contact Apple for backend access." }
+]

@@ -1,0 +1,7 @@
+[
+  { "q": "Which hash algorithm should I use?", "a": "For security-sensitive use: SHA-256 or SHA-512. For checksums: MD5 or SHA-1 are fine. For maximum security: SHA-3 or Blake2b. Never use MD5 or SHA-1 for passwords - use bcrypt/argon2 instead." },
+  { "q": "Is hashing reversible?", "a": "No. Hashing is a one-way function. You cannot recover the original text from a hash. That's what makes it useful for integrity checks and password storage." },
+  { "q": "What is the difference between SHA-256 and SHA-3?", "a": "SHA-256 (part of SHA-2) is the industry standard and widely supported. SHA-3 uses a completely different algorithm (Keccak) and is considered more future-proof against theoretical attacks on SHA-2." },
+  { "q": "Are my inputs stored anywhere?", "a": "Never. Text is sent to the backend, hashed, and returned. Nothing is logged or persisted." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

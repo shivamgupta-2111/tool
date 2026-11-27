@@ -1,0 +1,30 @@
+[
+  {
+    "q": "What files can Reducy compress?",
+    "a": "Images (JPG, PNG, WEBP, HEIC), video (MP4, MOV, WEBM), audio (MP3, WAV, AAC, M4A) and font files (TTF, OTF, WOFF). Files up to 200 MB are supported."
+  },
+  {
+    "q": "Will my file lose quality?",
+    "a": "The Balanced preset is tuned so the difference is hard to see or hear. Maximum squeezes harder for the smallest size. You can also set the quality yourself with the slider."
+  },
+  {
+    "q": "What do the WhatsApp and Email presets do?",
+    "a": "WhatsApp keeps photos and videos inside WhatsApp's size limits so they send without being re-compressed by the app. Email keeps attachments under 20 MB so they fit most mail providers."
+  },
+  {
+    "q": "Why convert to grayscale?",
+    "a": "Black-and-white images and videos carry less colour data, so they are often noticeably smaller - handy for scanned documents, receipts and forms."
+  },
+  {
+    "q": "What is font compression?",
+    "a": "Reducy converts TTF and OTF fonts to WOFF2, the most compact web font format. Turning on 'Latin characters only' removes other alphabets for an even smaller file - perfect for websites."
+  },
+  {
+    "q": "Is my original file changed?",
+    "a": "No. Reducy always creates a new compressed copy for you to download. Your original file is never modified."
+  },
+  {
+    "q": "Is Reducy free?",
+    "a": "Yes. Guests get 2 free operations, and signing in with your email unlocks more. No credit card or account setup needed."
+  }
+]

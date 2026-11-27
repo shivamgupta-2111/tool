@@ -1,0 +1,7 @@
+[
+  {"q":"What encryption is used to lock the PDF?","a":"AES-256 encryption via PyMuPDF. The PDF cannot be opened without the correct password. This is compatible with all major PDF readers (Adobe Acrobat, Preview, Chrome, etc.)."},
+  {"q":"Can I remove the password later?","a":"Yes - use any PDF reader with the correct password to open the file, then save or export it without a password. Or use the PDF Unlock tool (coming soon)."},
+  {"q":"What if I forget the password?","a":"There is no recovery. AES-256 encrypted PDFs cannot be opened without the password. Keep your password safe before locking."},
+  {"q":"Is the original PDF stored?","a":"Never. Your PDF is processed in memory and the locked version is returned immediately. The original is not stored, logged, or accessible after the response."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

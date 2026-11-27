@@ -1,0 +1,7 @@
+[
+  { "q": "What audio and video formats are supported?", "a": "Audio: MP3, WAV, AAC, M4A, OGG, FLAC, WMA, VOC, OPUS. Video: MP4, MOV, AVI, WEBM, MKV, FLV, WMV, M4V. You can convert audio ↔ audio, video ↔ video, or extract audio from video." },
+  { "q": "Can I extract audio from a video file?", "a": "Yes. Upload any video (MP4, MOV, MKV, etc.) and select an audio output format like MP3 or AAC. The backend strips the audio track and returns it as a standalone file." },
+  { "q": "Will converting reduce audio quality?", "a": "Converting between lossy formats (e.g. MP3 → AAC) can introduce minor quality loss. Converting to a lossless format like FLAC or WAV preserves the source quality. For best results, always convert from the highest-quality source you have." },
+  { "q": "Are my files stored or uploaded permanently?", "a": "No. Files are processed in memory only and returned immediately. Nothing is saved to disk, logged, or visible to anyone." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free conversions. Sign in for 3 more - 5 total per 5 minutes. A countdown popup appears when you hit the limit and resets automatically." }
+]

@@ -1,0 +1,7 @@
+[
+  {"q":"What is an HMAC?","a":"A Hash-based Message Authentication Code - it combines a message with a secret key to produce a fixed-length signature. If either the message or the key changes, the HMAC changes. Used to verify that a message hasn't been tampered with and came from a trusted sender."},
+  {"q":"What algorithms are supported?","a":"HMAC-SHA256, HMAC-SHA512, HMAC-SHA1 and HMAC-MD5. SHA-256 is the recommended default. MD5 and SHA-1 should only be used for legacy compatibility."},
+  {"q":"How is HMAC different from just hashing?","a":"A plain hash has no key - anyone can compute it. HMAC requires the secret key, so only parties who share the key can generate or verify it. This makes HMAC useful for API authentication (like AWS Signature V4) and webhook verification."},
+  {"q":"Are my message and key stored?","a":"Never. The message and key are processed server-side and the HMAC is returned immediately. Nothing is stored or logged."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

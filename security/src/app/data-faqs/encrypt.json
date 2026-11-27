@@ -1,0 +1,7 @@
+[
+  {"q":"What encryption algorithm is used?","a":"AES-256-CFB (Cipher Feedback Mode) with PBKDF2 key derivation (SHA-256, 100,000 iterations, random salt). This is the same standard used in many commercial encryption tools."},
+  {"q":"Where is my data encrypted?","a":"Server-side via the Python backend. Your plaintext is sent over HTTPS, encrypted, and the base64 ciphertext is returned immediately. Nothing is stored or logged."},
+  {"q":"Can I decrypt on any device?","a":"Yes - as long as you have the password and the base64 ciphertext, you can decrypt using any AES-256-CFB compatible tool. The salt and IV are embedded in the ciphertext output."},
+  {"q":"What if I forget the password?","a":"There is no recovery. AES-256 encryption with PBKDF2 is designed so that only the correct password can produce the plaintext. Keep your password safe."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

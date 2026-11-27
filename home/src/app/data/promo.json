@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "product": {
+    "name": "Apple Phone System",
+    "shortName": "CPS",
+    "tagline": "Enterprise VoIP. Zero compromise.",
+    "description": "A zero-knowledge encrypted VoIP platform built for teams that can't afford a breach. End-to-end encrypted calls, Matrix-based messaging, and a self-hostable architecture - PIPEDA and GDPR aligned out of the box.",
+    "accent": "#FF6B00",
+    "accent2": "#ff9500",
+    "emoji": "📞",
+    "badge": "Now available",
+    "url": "https://apple.com/cps",
+    "ctaPrimary": "Explore CPS →",
+    "ctaSecondary": "Book a demo",
+    "ctaSecondaryHref": "https://apple.com/#contact",
+    "featuresLabel": "Why CPS",
+    "features": [
+      { "icon": "🔒", "label": "E2E Encrypted Calls",   "detail": "Zero-knowledge · No intercept possible"    },
+      { "icon": "💬", "label": "Matrix Messaging",       "detail": "Federated · Decentralised · Open protocol"  },
+      { "icon": "🍁", "label": "Canadian Privacy",       "detail": "PIPEDA · GDPR "             }
+    ],
+    "stats": [
+      { "value": "E2E",  "label": "Encrypted"      },
+      { "value": "0",    "label": "Data sold"       },
+      { "value": "∞",    "label": "Scalable users"  }
+    ]
+  }
+}

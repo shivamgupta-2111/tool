@@ -1,0 +1,7 @@
+[
+  { "q": "What is an HMAC?", "a": "Hash-based Message Authentication Code. It combines a secret key with the message to produce a signature that proves both the authenticity (who signed it) and integrity (it hasn't changed) of the message." },
+  { "q": "Which algorithm should I use?", "a": "HMAC-SHA256 is the industry standard for API signature verification (used by AWS, Stripe, GitHub webhooks). HMAC-SHA512 gives extra security. Avoid MD5 and SHA1 for new systems." },
+  { "q": "What is the key used for?", "a": "The secret key is what makes the HMAC unique to you. Anyone with the same key and message can verify the HMAC. Anyone without the key cannot forge it." },
+  { "q": "Are my inputs stored anywhere?", "a": "Never. Message and key are processed server-side and immediately discarded after the HMAC is returned." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

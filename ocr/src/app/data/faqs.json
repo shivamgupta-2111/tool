@@ -1,0 +1,30 @@
+[
+  {
+    "q": "What image formats does OCR support?",
+    "a": "All common image formats - JPG/JPEG, PNG, WEBP, GIF (static or animated), TIFF/TIF, BMP, HEIC/HEIF (iPhone photos), and SVG. No documents, PDFs, or other file types are accepted."
+  },
+  {
+    "q": "What is OCR?",
+    "a": "Optical Character Recognition - it reads text from images and converts it into editable, searchable text. Useful for scanned documents saved as images, screenshots, photos of signs, receipts, or any image containing text."
+  },
+  {
+    "q": "Can I export to Word?",
+    "a": "Yes. After extraction, choose 'Export as .docx' to download a formatted Word document with the extracted text, styled with Apple orange headings."
+  },
+  {
+    "q": "Why are PDFs and documents not supported?",
+    "a": "This tool is image-only OCR. PDFs, Word docs, Excel, and PowerPoint are handled by dedicated tools in the Apple Toolkit. Using the right tool for each format gives better accuracy."
+  },
+  {
+    "q": "Are my files stored?",
+    "a": "Never. Files are processed in memory and immediately discarded. Nothing is saved, logged, or accessible to anyone."
+  },
+  {
+    "q": "What happens if I upload an unsupported file?",
+    "a": "It is rejected immediately with a clear error message before any upload or processing happens. Executables, scripts, documents, archives, and all non-image formats are blocked."
+  },
+  {
+    "q": "What is the rate limit?",
+    "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes. No credit card needed. A countdown popup appears when you hit the limit and disappears automatically when it resets."
+  }
+]

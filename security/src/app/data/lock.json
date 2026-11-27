@@ -1,0 +1,7 @@
+[
+  { "q": "What encryption does PDF locking use?", "a": "AES-256 encryption, the same standard used by governments and financial institutions. The PDF cannot be opened, printed, or copied without the correct password." },
+  { "q": "Will locked PDFs open in all PDF readers?", "a": "Yes. AES-256 encrypted PDFs are a standard format supported by Adobe Acrobat, Preview (macOS), most browsers, and any compliant PDF reader." },
+  { "q": "Can the password be recovered if I forget it?", "a": "No. AES-256 is designed to be unbreakable without the key. There is no backdoor. Store your password somewhere safe - we cannot help recover it." },
+  { "q": "Is my PDF stored on your servers?", "a": "Never. Your PDF is processed in memory and the encrypted version returned immediately. Nothing is saved to disk." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

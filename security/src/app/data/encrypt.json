@@ -1,0 +1,7 @@
+[
+  { "q": "What encryption algorithm is used?", "a": "AES-256-GCM (Galois/Counter Mode). It provides both encryption and authentication (AEAD), meaning any tampering with the ciphertext is detected on decryption." },
+  { "q": "How is the password used?", "a": "The password is run through PBKDF2 (100,000 iterations, SHA-256) with a random salt to derive the 256-bit AES key. The salt and IV are stored in the ciphertext output." },
+  { "q": "Can I decrypt elsewhere?", "a": "Yes. The output is a base64-encoded blob containing the salt, IV, and ciphertext in a standard format. Any AES-256-GCM implementation with PBKDF2 key derivation can decrypt it." },
+  { "q": "Are my inputs stored anywhere?", "a": "Never. Text and password are processed server-side and the result returned immediately. Nothing is logged or stored." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

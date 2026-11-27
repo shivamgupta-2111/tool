@@ -1,0 +1,110 @@
+"use client";
+import { useState } from "react";
+
+/* ─── Apple Design System ──── */
+
+export function ToolHero({
+  eyebrow,
+  title,
+  sub,
+  accent,
+
+}: {
+  eyebrow: string;
+  title: React.ReactNode;
+  sub: string;
+  accent?: string;
+  status?: string;
+}) {
+  const style = accent
+    ? ({
+      "--accent": accent,
+      "--accent-bg": `${accent}12`,
+      "--accent-border": `${accent}4d`,
+      "--hero-grad": `${accent}26`,
+      "--hero-grad-dark": `${accent}47`,
+    } as React.CSSProperties)
+    : undefined;
+  return (
+    <div style={style}>
+      <section className="cx-hero">
+        <div className="cx-eyebrow">
+          <span aria-hidden style={{ width: 22, height: 1, background: "var(--accent)" }} />
+          {eyebrow}
+          <span aria-hidden style={{ width: 22, height: 1, background: "var(--accent)" }} />
+        </div>
+        <h1 className="cx-title">{title}</h1>
+        <p className="cx-sub">{sub}</p>
+
+      </section>
+    </div>
+  );
+}
+
+export function FaqBlock({
+  faqs,
+  accent,
+  about,
+}: {
+  faqs: { q: string; a: string }[];
+  accent?: string;
+  about?: string;
+}) {
+  const [open, setOpen] = useState<number | null>(null);
+  const style = accent ? ({ "--accent": accent } as React.CSSProperties) : undefined;
+  return (
+    <section className="ceph-section-faq" style={style}>
+      <div className="cx-frame" style={{ background: "transparent" }}>
+        <div style={{ maxWidth: 860, margin: "0 auto", padding: "72px 24px 84px" }}>
+          <div className="cx-faq-head">FAQ</div>
+          <h2 className="cx-faq-title">Common questions{about ? ` about ${about}` : ""}</h2>
+          {faqs.map((faq, i) => (
+            <div key={i} className="cx-faq-item">
+              <button
+                className="cx-faq-q"
+                aria-expanded={open === i}
+                onClick={() => setOpen(open === i ? null : i)}
+              >
+                <span className="cx-faq-idx">{String(i + 1).padStart(2, "0")}</span>
+                <span className="cx-faq-qt">{faq.q}</span>
+                <span className="cx-faq-x">+</span>
+              </button>
+              {open === i && <p className="cx-faq-a">{faq.a}</p>}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
+/* ─── HowTo - numbered "how to use" steps ────────────────────── */
+export function HowTo({
+  steps,
+  accent,
+  title = "How to use it",
+}: {
+  steps: { t: string; d: string }[];
+  accent?: string;
+  title?: string;
+}) {
+  const style = accent ? ({ "--accent": accent } as React.CSSProperties) : undefined;
+  return (
+    <section className="ceph-section-alt" style={style}>
+      <div style={{ maxWidth: 1040, margin: "0 auto", padding: "72px 24px 80px" }}>
+        <div className="cx-faq-head" style={{ textAlign: "center" }}>Guide</div>
+        <h2 className="cx-faq-title" style={{ textAlign: "center", marginBottom: 40 }}>{title}</h2>
+        <div className="cx-steps">
+          {steps.map((s, i) => (
+            <div key={i} className="cx-step">
+              <div className="cx-step-n">{i + 1}</div>
+              <div className="cx-step-t">{s.t}</div>
+              <div className="cx-step-d">{s.d}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

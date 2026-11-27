@@ -1,0 +1,7 @@
+[
+  { "q": "What does this tool check for?", "a": "Digital signature fields (signed or unsigned), encryption status, page count, and document metadata (author, creator, producer, creation date). Useful for verifying the authenticity of received PDFs." },
+  { "q": "What is a digital signature in a PDF?", "a": "A cryptographic seal embedded in the PDF that proves a specific person or organisation signed it and that the document hasn't changed since signing. Different from a visual signature image." },
+  { "q": "Can this verify if a signature is valid?", "a": "The tool detects the presence and fields of signatures. Full cryptographic verification (checking the certificate chain) requires the Python PyMuPDF backend with access to the signer's certificate." },
+  { "q": "Is my PDF stored anywhere?", "a": "Never. Your PDF is processed in memory and immediately discarded after the analysis result is returned." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

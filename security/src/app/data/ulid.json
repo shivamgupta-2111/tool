@@ -1,0 +1,7 @@
+[
+  { "q": "What is a ULID?", "a": "A Universally Unique Lexicographically Sortable Identifier. 128-bit compatible with UUID but encodes a 48-bit millisecond timestamp in the first 10 characters, making them naturally sortable by creation time." },
+  { "q": "When should I use ULID instead of UUID?", "a": "Use ULID when you need IDs that sort correctly by insertion order - database primary keys, event IDs, log entries. Use UUID when you need maximum compatibility with existing systems." },
+  { "q": "Are ULIDs URL-safe?", "a": "Yes. ULIDs use Crockford's base32 encoding (0-9, A-Z, excluding I, L, O, U) - no special characters, always uppercase, safe in URLs and filenames." },
+  { "q": "Are my ULIDs stored anywhere?", "a": "Never. Generated and returned immediately. Nothing is logged." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes." }
+]

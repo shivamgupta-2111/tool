@@ -1,0 +1,7 @@
+[
+  {"q":"What key sizes are available?","a":"1024-bit (legacy, testing only), 2048-bit (current standard), and 4096-bit (high-security). 2048-bit is recommended for most use cases. 4096-bit provides extra margin but is significantly slower to generate and use."},
+  {"q":"What format are the keys in?","a":"PEM (Privacy-Enhanced Mail) format - the standard format used by OpenSSL, SSH, TLS certificates, and most security libraries. Keys start with -----BEGIN RSA PRIVATE KEY----- and -----BEGIN PUBLIC KEY-----."},
+  {"q":"Are the private keys stored?","a":"Never. Keys are generated server-side and returned immediately. They are not logged, cached, or stored anywhere. The server has no record of your keys after the response."},
+  {"q":"Can I use these keys for SSH?","a":"Yes - the public key can be converted to OpenSSH format with: ssh-keygen -f public_key.pem -i -m PKCS8. The private key works directly with most tools."},
+  {"q":"What is the rate limit?","a":"Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes."}
+]

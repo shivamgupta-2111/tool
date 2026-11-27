@@ -1,0 +1,7 @@
+[
+  { "q": "What key size should I use?", "a": "2048-bit is the current standard for most uses. 4096-bit is recommended for very long-lived keys or high-security environments. 1024-bit is no longer considered secure and should only be used for testing." },
+  { "q": "What format are the keys in?", "a": "PEM format (Base64-encoded DER with -----BEGIN/END----- headers). Compatible with OpenSSL, SSH, TLS certificates, code signing, and most programming languages." },
+  { "q": "Are my private keys stored anywhere?", "a": "Never. Keys are generated server-side and returned in the response only. Nothing is stored, logged, or cached. Download your private key immediately and store it securely." },
+  { "q": "Can I use these keys for SSH?", "a": "The keys are standard RSA PEM format. For SSH you'll typically want to convert the public key to OpenSSH format using ssh-keygen: ssh-keygen -f key.pem -e -m pkcs8." },
+  { "q": "What is the rate limit?", "a": "Guest users get 2 free operations. Sign in for 3 more - 5 total per 5 minutes. 4096-bit generation is CPU-intensive so rate limits apply strictly." }
+]
